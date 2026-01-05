@@ -1,0 +1,23 @@
+{
+    "name": "clementjaunay/dolitoolkit",
+    "description": "Toolkit/Help for Dolibarr module.",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "DoliToolKit\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Clément Jaunay",
+            "email": "contact@clement-jny.fr"
+        }
+    ],
+    "bin": ["bin/console"],
+    "scripts": {
+        "console": "php bin/console"
+    }
+}
